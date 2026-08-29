@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import "./RoomShowcase.css";
+import roomImage from "../../assets/Mediacenter/ItemsImages/01-3-scaled.jpg";
 
 export default function RoomShowcase() {
   useEffect(() => {
@@ -24,31 +25,31 @@ export default function RoomShowcase() {
     {
       title: "Deluxe Twin Room",
       text: "Twins Bed, City View, Free Wifi, Luxury & Comfort.",
-      image: "/src/assets/mediacenter/ItemsImages/01-3-scaled.jpg",
+      image: roomImage,
     },
     {
       title: "Luxury Suite",
       text: "Royal comfort with modern styling for premium guests.",
-      image: "/src/assets/mediacenter/ItemsImages/01-3-scaled.jpg",
+      image: roomImage,
     },
     {
       title: "Executive Room",
       text: "Elegant space perfect for families & business travelers.",
-      image: "/src/assets/mediacenter/ItemsImages/01-3-scaled.jpg",
+      image: roomImage,
     },
   ];
 
   return (
     <section className="room-section rs-animate">
       <div className="container py-5">
-        
+
         <div className="text-center mb-5" data-aos="fade-up">
           <p className="room-subtitle">Our Rooms</p>
           <h2 className="room-title">Luxury Living Spaces</h2>
         </div>
 
         <div id="roomCarousel" className="carousel slide carousel-fade" data-bs-ride="carousel">
-       
+
           <div className="carousel-indicators">
             {rooms.map((_, idx) => (
               <button
@@ -60,7 +61,7 @@ export default function RoomShowcase() {
             ))}
           </div>
 
-      
+
           <div className="carousel-inner rounded-4 shadow-lg">
             {rooms.map((room, index) => (
               <div className={`carousel-item ${index === 0 ? "active" : ""}`} key={index}>
@@ -80,7 +81,7 @@ export default function RoomShowcase() {
             ))}
           </div>
 
-          
+
           <button className="carousel-control-prev" type="button" data-bs-target="#roomCarousel" data-bs-slide="prev">
             <span className="carousel-control-prev-icon custom-control"></span>
           </button>
